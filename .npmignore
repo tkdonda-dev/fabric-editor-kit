@@ -1,0 +1,23 @@
+# Source
+src/
+demo/
+*.config.ts
+tsconfig*.json
+.eslintrc*
+.prettierrc*
+.github/
+.vscode/
+
+# Dev files
+node_modules/
+*.log
+*.tgz
+
+# Test
+**/*.test.ts
+**/*.spec.ts
+coverage/
+
+# Misc
+.DS_Store
+.env*
